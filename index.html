@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Sample project - first-repo" />
+		<title>First Repo</title>
+		<!-- Favicon and other meta can be added here -->
+	</head>
+	<body>
+		<header>
+			<h1>First Repo</h1>
+			<p>A minimal HTML5 template for the project.</p>
+		</header>
+
+		<main>
+			<section>
+				<h2>Welcome</h2>
+				<p>This is the homepage for the <code>first-repo</code> project.</p>
+				<p>Open <a href="README.md">README.md</a> for more information.</p>
+			</section>
+		</main>
+
+		<footer>
+			<small>&copy; <span id="year"></span> first-repo</small>
+		</footer>
+
+		<!-- Link to local script (keeps existing workspace script.js) -->
+		<script src="script.js" defer></script>
+		<script>
+			// small inline script to set the year if script.js is not present or for quick demo
+			(function(){
+				var y = new Date().getFullYear();
+				var el = document.getElementById('year');
+				if (el) el.textContent = y;
+			})();
+		</script>
+	</body>
+</html>
